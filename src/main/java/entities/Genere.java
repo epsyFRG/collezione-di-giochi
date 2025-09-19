@@ -1,0 +1,5 @@
+package entities;
+
+public enum Genere {
+    RPG, FPS, SPORT, AVVENTURA, STRATEGIA, PLATFORM, PICCHIADURO, ROGUELIKE, METROIDVANIA, MOBA
+}
